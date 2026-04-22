@@ -1,0 +1,27 @@
+/* Custom Overrides for AdminLTE 3 */
+
+/* Ensure the wrapper and content-wrapper have the correct background and padding */
+.content-wrapper {
+  background-color: #f4f6f9 !important;
+}
+
+/* Fix for React root element */
+#root {
+  height: 100%;
+}
+
+/* Ensure the sidebar takes full height in the browser */
+.main-sidebar {
+  min-height: 100vh;
+}
+
+/* Fix for footer positioning if content is short */
+.main-footer {
+  bottom: 0;
+  left: 0;
+  position: relative;
+  right: 0;
+  z-index: 1032;
+}.wrapper {
+  min-height: 100%;
+}
